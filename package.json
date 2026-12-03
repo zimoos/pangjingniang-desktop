@@ -1,0 +1,39 @@
+{
+  "name": "pangjingniang-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "胖鲸娘 · Tauri 桌面角色与 Pi 编码助手",
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "predev": "node scripts/build.mjs",
+    "dev": "tauri dev",
+    "pretest": "node scripts/build.mjs",
+    "desktop:build": "node scripts/build.mjs && node scripts/prepare-host.mjs && tauri build",
+    "prepare:host": "node scripts/build.mjs && node scripts/prepare-host.mjs"
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.7.0",
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "sherpa-onnx-node": "^1.13.2",
+    "ws": "^8.18.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.58.0"
+  },
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zimoos/pangjingniang-desktop.git"
+  }
+}

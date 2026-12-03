@@ -1,0 +1,89 @@
+{
+  "asr": {
+    "repo": "csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17",
+    "revision": "2365baeacb507f821a0c8120fcee3d484dba7a07",
+    "files": [
+      {
+        "file": "model.int8.onnx",
+        "size": 239233841,
+        "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51"
+      },
+      {
+        "file": "tokens.txt",
+        "size": 315894,
+        "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+      }
+    ]
+  },
+  "mlx": {
+    "repo": "mlx-community/Breeze-TTS-2-mlx-8bit",
+    "revision": "c6e4a2ff6ab9afba68b7853de802273ffe23fb49",
+    "files": [
+      {
+        "file": "LICENSE",
+        "size": 18856,
+        "sha256": "2a143ae167cb0253d95bafa694e415570dcce336d712230d205c538523bbd855"
+      },
+      {
+        "file": "NOTICE",
+        "size": 146,
+        "sha256": "70bc248b98e5bb527f160c86be56d60ef8c63776c43051273643db036ebee40d"
+      },
+      {
+        "file": "audio_tokenizer/config.json",
+        "size": 2336,
+        "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167"
+      },
+      {
+        "file": "audio_tokenizer/configuration.json",
+        "size": 76,
+        "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd"
+      },
+      {
+        "file": "audio_tokenizer/model.safetensors",
+        "size": 682293092,
+        "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+      },
+      {
+        "file": "audio_tokenizer/preprocessor_config.json",
+        "size": 234,
+        "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb"
+      },
+      {
+        "file": "config.json",
+        "size": 12379,
+        "sha256": "91cf471c3a9bd00e61046a5e08dce22967f161e75488d21b128026154111be65"
+      },
+      {
+        "file": "generation_config.json",
+        "size": 251,
+        "sha256": "2ef3f2c0ab8d9ad241059138a795433c5410fd9954efb9625674ecd2a9529434"
+      },
+      {
+        "file": "model.safetensors",
+        "size": 3885721536,
+        "sha256": "d7a82315bcc59c3057f13bb85100743c7cd40692e38145fb255d6c1f0bf447bc"
+      },
+      {
+        "file": "model.safetensors.index.json",
+        "size": 98863,
+        "sha256": "113da60084ed077d67dd99706e5619f4c40056d777225923302cb957b3677026"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "size": 886,
+        "sha256": "194f265bb588d142a16f27d9576104eb3dab3d7ba9961541d2d6e3d5e77e6470"
+      },
+      {
+        "file": "tokenizer.json",
+        "size": 33386945,
+        "sha256": "d3ec9ac3eb2392389b9f5112e85d8b43316494addb587ba7b7a9d61eac23af96"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "size": 1157960,
+        "sha256": "2c084fd6725c2284e8aa6da095a8d036d48fe79665595bfcd50371821b620e44"
+      }
+    ]
+  }
+}

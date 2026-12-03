@@ -1,0 +1,6 @@
+{
+  "identifier": "desktop-ui",
+  "description": "Local desktop windows receive application events.",
+  "windows": ["onboarding", "panel", "pet"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

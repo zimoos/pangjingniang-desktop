@@ -1,0 +1,2 @@
+const{contextBridge,ipcRenderer}=require('electron');
+contextBridge.exposeInMainWorld('whale',{preferences:()=>ipcRenderer.invoke('preferences'),diagnostics:()=>ipcRenderer.invoke('diagnostics'),request:(method,params)=>ipcRenderer.invoke('request',method,params),onEvent:cb=>ipcRenderer.on('backend-event',(_,m)=>cb(m)),panel:()=>ipcRenderer.send('panel'),mouse:interactive=>ipcRenderer.send('mouse',interactive),drag:p=>ipcRenderer.send('drag',p),microphone:()=>ipcRenderer.invoke('microphone'),onFocus:cb=>ipcRenderer.on('focus-input',cb)});

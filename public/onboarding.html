@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'">
+  <title>连接你的模型 · 胖鲸娘</title>
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <main>
+    <aside class="portrait">
+      <div class="portrait-content">
+        <img src="app-icon.png" alt="胖鲸娘" draggable="false">
+        <button class="preview" id="preview" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
+          <span>试听胖鲸娘的声音</span>
+        </button>
+        <audio id="sample" src="assets/voices/preview.wav" preload="none"></audio>
+        <span id="preview-status" role="status"></span>
+      </div>
+    </aside>
+    <section class="setup" aria-labelledby="title">
+      <div class="sheet">
+        <h1 id="title">连接你的模型</h1>
+        <div class="tabs" role="tablist" aria-label="模型来源">
+          <button type="button" role="tab" id="online-tab" aria-controls="online" aria-selected="true">在线模型</button>
+          <button type="button" role="tab" id="local-tab" aria-controls="local" aria-selected="false" tabindex="-1">本地模型</button>
+        </div>
+        <form id="model-form" novalidate>
+          <fieldset disabled id="controls">
+            <section id="online" role="tabpanel" aria-labelledby="online-tab">
+              <label for="provider">服务商</label>
+              <select id="provider" name="provider"></select>
+              <p id="detected" hidden></p>
+              <div id="key-field" class="field" hidden>
+                <div class="field-heading"><label for="key">API Key</label><button type="button" class="link" id="get-key">获取密钥 ↗</button></div>
+                <div class="key-wrap">
+                  <input id="key" name="key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="key-error">
+                  <button type="button" id="reveal" aria-label="显示密钥" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12c2.4-4.1 6-6.5 10-6.5s7.6 2.4 10 6.5c-2.4 4.1-6 6.5-10 6.5S4.4 16.1 2 12Z"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+                </div>
+                <p class="error" id="key-error" hidden></p>
+              </div>
+              <details id="advanced" class="field">
+                <summary>高级设置</summary>
+                <div class="field" id="url-field"><label for="url">接口地址（Base URL）</label><input id="url" name="url" type="url" autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="url-error"><p class="error" id="url-error" hidden></p></div>
+                <div class="field">
+                  <div class="field-heading"><label for="model">模型</label><button type="button" class="link" id="get-models">获取模型列表</button></div>
+                  <input id="model" name="model" list="models" autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="model-error">
+                  <datalist id="models"></datalist><p class="error" id="model-error" hidden></p>
+                </div>
+              </details>
+            </section>
+            <section id="local" role="tabpanel" aria-labelledby="local-tab" hidden>
+              <p id="local-migration" hidden>原本地连接需要重新设置。请选择 Ollama 或 LM Studio。</p>
+              <div class="field-heading"><label for="local-provider">本地服务</label><button type="button" class="link" id="get-local-app"></button></div>
+              <select id="local-provider"></select>
+              <div class="field">
+                <div class="field-heading"><label for="local-model">模型</label><button type="button" class="link" id="refresh-local">刷新模型</button></div>
+                <select id="local-model" disabled aria-describedby="local-status"></select>
+                <p id="local-status" role="status"></p>
+              </div>
+              <details class="field" id="local-advanced">
+                <summary>连接设置</summary>
+                <div class="field"><label for="local-url">本机服务地址</label><input id="local-url" type="url" autocomplete="off" spellcheck="false" autocapitalize="none"></div>
+                <div class="field"><label for="local-key">API Key（服务已开启鉴权时填写）</label><input id="local-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none"></div>
+              </details>
+            </section>
+            <p id="feedback" role="status" hidden></p>
+            <button type="submit" class="primary" id="start" disabled>验证并开始</button>
+          </fieldset>
+        </form>
+        <button type="button" id="retry-setup" class="link" hidden>重新加载配置</button>
+      </div>
+    </section>
+  </main>
+  <script src="onboarding.js" type="module"></script>
+</body>
+</html>

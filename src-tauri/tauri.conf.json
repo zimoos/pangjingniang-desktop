@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "胖鲸娘",
+  "mainBinaryName": "pangjingniang-desktop",
+  "version": "0.1.0",
+  "identifier": "com.zimoos.pangjingniang",
+  "build": { "frontendDist": "../public" },
+  "app": {
+    "withGlobalTauri": true,
+    "macOSPrivateApi": true,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self' customprotocol: asset:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; frame-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "nsis"],
+    "icon": ["../public/app-icon.png", "../public/app-icon.icns", "icons/icon.ico"],
+    "resources": { "resources/host/": "host/" },
+    "macOS": { "minimumSystemVersion": "14.0", "entitlements": "Entitlements.plist", "signingIdentity": "-" }
+  }
+}

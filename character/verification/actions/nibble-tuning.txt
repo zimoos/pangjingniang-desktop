@@ -1,0 +1,1 @@
+ParamNibble amplitude: 6 degrees; random 600 frames: 0 folded triangles.

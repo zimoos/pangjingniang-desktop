@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Hair_Back",
+    "atlas": [
+      4,
+      4
+    ],
+    "pixels_outside_old_mesh": 0
+  },
+  {
+    "name": "Pose_Wave",
+    "atlas": [
+      2530,
+      4
+    ],
+    "pixels_outside_old_mesh": 0
+  },
+  {
+    "name": "Pose_Explain",
+    "atlas": [
+      1156,
+      1148
+    ],
+    "pixels_outside_old_mesh": 0
+  },
+  {
+    "name": "Pose_Point",
+    "atlas": [
+      1679,
+      4
+    ],
+    "pixels_outside_old_mesh": 0
+  }
+]

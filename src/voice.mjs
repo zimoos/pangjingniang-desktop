@@ -15,19 +15,15 @@ export const voiceProfiles={
  tiny:{label:'学说话的小奶音',instruction:'中文女婴声音，刚学会说话的稚嫩小奶音，软软糯糯，细小而温暖，舌尖音稍轻，吐字不太利落但可以听懂，有轻微呼吸和小小的犹豫，语气好奇、开心，避免尖锐电子音。'},
  soft:{label:'轻声奶音',instruction:'普通话幼态女孩奶音，很轻很软，圆润的高音，温柔的小气声，稚嫩但不刺耳，略带初学说话的含糊和停顿，音量稳定，语速自然，亲近地对一个熟悉的人说话。'}
 };
-export function referenceConfigPath(dataDir) {
- return [join(dataDir,'reference-voice.json'), fileURLToPath(new URL('../config/voices/reference.json',import.meta.url))].find(existsSync);
-}
 export class Voice extends EventEmitter{
  constructor({profile,model='voxa-balanced',dataDir=process.env.PANGJINGNIANG_DATA_DIR||join(homedir(),'Library/Application Support/胖鲸娘'),
    modelDir=join(homedir(),'dev/agent-voice-kit/models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17'),ttsRuntime,ttsModel,ttsExecutable}={}) {
   super();
-  const file=referenceConfigPath(dataDir);
-  if(file){
-   this.reference=JSON.parse(readFileSync(file,'utf8'));
-   this.reference.audioPath=resolve(dirname(file),this.reference.audioPath);
-  }
-  Object.assign(this,{profile:profile||(file?'reference':'milk'),model,dataDir,ttsRuntime,ttsModel,ttsExecutable,pending:new Map(),seq:0,url:null,asrReady:false});
+  const legacy=join(dataDir,'reference-voice.json');
+  const file=existsSync(legacy)?legacy:fileURLToPath(new URL('../config/voices/reference.json',import.meta.url));
+  this.reference=JSON.parse(readFileSync(file,'utf8'));
+  this.reference.audioPath=resolve(dirname(file),this.reference.audioPath);
+  Object.assign(this,{profile:profile||'reference',model,dataDir,ttsRuntime,ttsModel,ttsExecutable,pending:new Map(),seq:0,url:null,asrReady:false});
   if(existsSync(join(modelDir,'model.int8.onnx'))) {
    this.asr=new Worker(new URL('./asr-worker.mjs',import.meta.url),{workerData:{modelDir},execArgv:[]});
    this.asr.on('message',m=>{

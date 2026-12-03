@@ -1,0 +1,25 @@
+Use case: stylized-concept. Output one square image at the largest square size available.
+
+Character: The attached image is a STYLE AND IDENTITY reference only. Adapt this character for a Live2D half-body portrait while keeping her identity, DO NOT redesign her.
+A tiny round chibi whale girl, very large round head, round full cheeks, very short compact torso, delicate luminous blue anime eyes and a tiny playful closed smile. Deep navy-blue hair with vivid cyan-blue curled tips, abundant fluffy long hair, small navy whale-fin ear ornaments with pale undersides and blue bows, a small top hair curl, and an ivory scalloped ruffle hairband. Preserve the original pretty face, rounded chibi proportions and refined anime illustration quality, not flat vector art.
+A dark navy little dress with ivory ruffled collar and shoulder frills, small dark blue bow with a tiny heart clasp, ivory shirt panel, navy waist belt, and ivory apron with small whale and bubble embroidery. Tiny short arms with compact fitted short puff sleeves and neat narrow white cuffs; tiny natural five-digit hands.
+Deliberately DIFFERENT from the reference: use a half-body framing rather than showing shoes and legs, a plain pure white background, a slightly visible short neck, eyebrows unobscured by the fringe, and move the long hair behind the shoulders and arms so those parts can move independently. No new outfit, no beret, no sailor suit, no long torso, no bag, no props, no scene. Preserve the cute compact shape.
+The character is not holding anything.
+
+Framing: straight-on half-body view, the head and body facing the viewer squarely, framed from just above the head down to the waist, centred, shoulders level. There is a clear empty white margin above the head: the top of the head (or of the headwear) sits at about 7 percent of the frame height, the eye line at about 43 percent, the chin at about 62 percent, the shoulder line at about 68 percent, and the bottom edge cuts at the waist. The head including hair and headwear spans about 60 percent of the frame width. Leave at least 12 percent empty margin to the left and right of the character so a raised hand fits later. Square canvas.
+
+Required structural choices, all deliberate and all necessary for rigging:
+- The character must have a clearly visible NECK. Draw a real cylindrical neck roughly one fifth of the face width, short and natural for this chibi character, with its own contour line on both sides and soft cylindrical shading. The chin must NOT touch the collar: leave a clear stretch of neck between the chin and the collar. The jaw line is drawn only on the face, never repeated on the neck.
+- Short rounded side-parted navy bangs in the same hairstyle as the reference, ending above both thin eyebrows so their full length can be seen. Keep the forehead compact and the character cute. No hair crosses the eyes, and no cast shadow on the forehead.
+- The side sections in front of each ear are solid curved locks ending at chin level with clear outlines, keeping the cyan-blue tips. No loose strands across the cheek. The whale-fin ornaments sit behind these side locks.
+- Hair and skin never share a colour: the hair has a thin clear outline along all its edges and cool shading; the skin has warm shading.
+- The voluminous long navy-to-cyan back hair flows behind the neck, shoulders and back, visible outside the arms. Keep the original large fluffy wave silhouette. No long hair crosses the chest or arms, and the arm-to-body gaps remain white.
+- Headwear, if any, sits on top of the head, its lower edge resting on the hair above the hairline; it does not cover the forehead or the eyebrows.
+- 
+- 
+- The blush is soft and stays inside the cheeks, away from the face outline; no hatching lines.
+- Both arms hang relaxed at the sides, hands visible, with a clear gap between each arm and the torso.
+- Neutral expression: eyes open looking straight at the viewer, relaxed closed mouth with a faint smile, eyebrows level.
+
+Rendering: clean even cel shading with soft edges and crisp thin linework. Flat even frontal lighting, NO cast shadows anywhere, no paper grain, no canvas texture, no heavy gradients, no glow. Plain pure white background. No scene, no props, no ground shadow, no text, no watermark, no border, no signature.
+Rigging constraints: no choker, hanging ribbons, accessory crossing the neck or face (other than glasses and earrings as described above), or decoration bridging from an arm to the torso. A necklace only as a thin chain lying on the clothing below the collar, with at most one small pendant hanging on the chest, clear of the hair, the neck skin and the arms.

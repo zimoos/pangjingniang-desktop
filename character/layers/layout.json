@@ -1,0 +1,270 @@
+{
+  "width": 1254,
+  "height": 1344,
+  "layers": [
+    {
+      "name": "Hair_Back",
+      "texture": "parts/Hair_Back.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Neck",
+      "texture": "parts/Neck.png",
+      "group": "neck",
+      "visible": true
+    },
+    {
+      "name": "Body",
+      "texture": "parts/Body.png",
+      "group": "body",
+      "visible": true
+    },
+    {
+      "name": "Face_Skin",
+      "texture": "parts/Face_Skin.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Cheek_Flush_L",
+      "texture": "parts/Cheek_Flush_L.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Cheek_Flush_R",
+      "texture": "parts/Cheek_Flush_R.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Eye_White_L",
+      "texture": "parts/Eye_White_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Iris_L",
+      "texture": "parts/Iris_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Open_L",
+      "texture": "parts/Eye_Open_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Crease_L",
+      "texture": "parts/Eye_Crease_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Lower_L",
+      "texture": "parts/Eye_Lower_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Closed_L",
+      "texture": "parts/Eye_Closed_L.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Eye_Smile_L",
+      "texture": "parts/Eye_Smile_L.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Eye_White_R",
+      "texture": "parts/Eye_White_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Iris_R",
+      "texture": "parts/Iris_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Open_R",
+      "texture": "parts/Eye_Open_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Crease_R",
+      "texture": "parts/Eye_Crease_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Lower_R",
+      "texture": "parts/Eye_Lower_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Eye_Closed_R",
+      "texture": "parts/Eye_Closed_R.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Eye_Smile_R",
+      "texture": "parts/Eye_Smile_R.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Mouth_Closed",
+      "texture": "parts/Mouth_Closed.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Mouth_Open",
+      "texture": "parts/Mouth_Open.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Mouth_O",
+      "texture": "parts/Mouth_O.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Mouth_Line",
+      "texture": "parts/Mouth_Line.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Mouth_Frown",
+      "texture": "parts/Mouth_Frown.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Brow_Neutral_L",
+      "texture": "parts/Brow_Neutral_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Brow_Troubled_L",
+      "texture": "parts/Brow_Troubled_L.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Brow_Angry_L",
+      "texture": "parts/Brow_Angry_L.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Brow_Neutral_R",
+      "texture": "parts/Brow_Neutral_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Brow_Troubled_R",
+      "texture": "parts/Brow_Troubled_R.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Brow_Angry_R",
+      "texture": "parts/Brow_Angry_R.png",
+      "group": "head",
+      "visible": false
+    },
+    {
+      "name": "Hair_Side_R",
+      "texture": "parts/Hair_Side_R.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Hair_Side_L",
+      "texture": "parts/Hair_Side_L.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Hair_Bang",
+      "texture": "parts/Hair_Bang.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Hat",
+      "texture": "parts/Hat.png",
+      "group": "head",
+      "visible": true
+    },
+    {
+      "name": "Pose_Wave",
+      "texture": "parts/Pose_Wave.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Pose_Explain",
+      "texture": "parts/Pose_Explain.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Pose_Point",
+      "texture": "parts/Pose_Point.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Pose_Akimbo",
+      "texture": "parts/Pose_Akimbo.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Pose_Eat",
+      "texture": "parts/Pose_Eat.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Pose_Work",
+      "texture": "parts/Pose_Work.png",
+      "group": "pose",
+      "visible": false
+    },
+    {
+      "name": "Work_Desk",
+      "texture": "parts/Work_Desk.png",
+      "group": "body",
+      "visible": false
+    },
+    {
+      "name": "Work_Arm_L",
+      "texture": "parts/Work_Arm_L.png",
+      "group": "body",
+      "visible": false
+    },
+    {
+      "name": "Work_Arm_R",
+      "texture": "parts/Work_Arm_R.png",
+      "group": "body",
+      "visible": false
+    }
+  ]
+}

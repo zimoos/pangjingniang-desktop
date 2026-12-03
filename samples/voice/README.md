@@ -22,4 +22,6 @@
 | 连续唤醒输入，24 kHz | 8.48 秒 | [播放 WAV](https://raw.githubusercontent.com/zimoos/pangjingniang-desktop/main/samples/voice/wake-test.wav) |
 | 同段唤醒输入，48 kHz | 8.48 秒 | [播放 WAV](https://raw.githubusercontent.com/zimoos/pangjingniang-desktop/main/samples/voice/wake-test-48k.wav) |
 
-在仓库根目录运行 `shasum -a 256 -c samples/voice/SHA256SUMS` 可核对全部八个文件。
+合成默认使用[原始参考录音](../../config/voices/reference.wav)和[逐字稿](../../config/voices/reference.json)。
+
+在仓库根目录运行 `shasum -a 256 -c samples/voice/SHA256SUMS` 可核对上述九个音频文件。

@@ -118,26 +118,7 @@ async function startMic(){if(api.modelSettings && !await voiceRequest('prepare_v
 async function stopMic(){mic=false;micGeneration++;recording=false;recordingWakeAcknowledged=false;voiceBuffers=[];preRoll=[];pendingUtterances=[];wakeWindow?.clear();voiceSamples=0;voicedSamples=0;conversation.reset();micStream?.getTracks().forEach(t=>t.stop());processor?.disconnect();await micContext?.close();$('mic-button').textContent='开启语音';if(state)render(state);}
 $('mic-button').onclick=()=>{localStorage.setItem('mic-enabled',mic?'false':'true');(mic?stopMic():startMic()).catch(e=>notice(e.message));};
 // Keep the window interactive only over painted character pixels or controls.
-if(pet){let drag;const frame=$('character');
- function hit(event, inside) {
-   let interactive = !!event.target.closest?.('button,input,form,.bubble');
-   if (inside) {
-     const doc = frame.contentDocument, canvas = doc?.querySelector('canvas');
-     if (canvas) {
-       const rect = canvas.getBoundingClientRect();
-       const x = Math.floor((event.clientX - rect.left) / rect.width * canvas.width);
-       const y = Math.floor((rect.bottom - event.clientY) / rect.height * canvas.height);
-       try {
-         const pixel = new Uint8Array(4), gl = canvas.getContext('webgl');
-         gl.readPixels(Math.max(0,x), Math.max(0,y), 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel);
-         interactive = pixel[3] > 15;
-       } catch { interactive = true; }
-     } else {
-       interactive = doc?.elementFromPoint(event.clientX,event.clientY)?.id === 'pet-icon';
-     }
-   }
-   api.mouse(interactive || !!drag);
- }
+if(pet){let drag;const frame=$('character');function hit(e,inside){let interactive=!!e.target.closest?.('button,input,form,.bubble');if(inside){const canvas=frame.contentDocument?.querySelector('canvas');if(canvas){const r=canvas.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)/r.width*canvas.width),y=Math.floor((r.bottom-e.clientY)/r.height*canvas.height);try{const pixel=new Uint8Array(4),gl=canvas.getContext('webgl');gl.readPixels(Math.max(0,x),Math.max(0,y),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);interactive=pixel[3]>15;}catch{interactive=true;}}}api.mouse(interactive||!!drag);}
  document.addEventListener('mousemove',e=>hit(e,false));frame.onload=()=>{const d=frame.contentDocument;d.addEventListener('mousemove',e=>{hit(e,true);if(drag&&e.buttons===1){api.drag({dx:e.screenX-drag.x,dy:e.screenY-drag.y});drag={x:e.screenX,y:e.screenY};}});d.addEventListener('mousedown',e=>{if(e.button===0)drag={x:e.screenX,y:e.screenY};});d.addEventListener('mouseup',()=>drag=null);updatePerformance(true);};
  // A native window ignoring clicks no longer receives browser mousemove events.
  if (api.pointerWhenIgnored) setInterval(async () => {

@@ -1,0 +1,428 @@
+{
+  "name": "LittleWhale",
+  "model_id": "Model",
+  "canvas": [
+    1254,
+    1344
+  ],
+  "art": "../layers",
+  "prepared": "prepared",
+  "layers": {},
+  "head": {
+    "pivot": [
+      622,
+      907
+    ],
+    "tilt_deg": 12,
+    "face": {
+      "centre": [
+        618,
+        694
+      ],
+      "rx": 243,
+      "ry_up": 326,
+      "ry_down": 164
+    },
+    "silhouette": 2.0,
+    "yaw_px": 36,
+    "pitch_px": [
+      20,
+      17
+    ],
+    "rigid": 0.6,
+    "features": {
+      "eye_L": [
+        492,
+        697
+      ],
+      "eye_R": [
+        756,
+        690
+      ],
+      "brow_L": [
+        490,
+        586
+      ],
+      "brow_R": [
+        756,
+        580
+      ],
+      "nose": [
+        618,
+        730
+      ],
+      "mouth": [
+        623,
+        769
+      ]
+    },
+    "nose_turn": {
+      "strength": 0.33,
+      "show": 0.75,
+      "fade": 0.65
+    }
+  },
+  "neck": {
+    "layer": "Neck",
+    "chin_v": [
+      [
+        551,
+        851
+      ],
+      [
+        622,
+        857
+      ],
+      [
+        692,
+        851
+      ]
+    ],
+    "chin_v_clear": 5,
+    "tilt_band": [
+      917,
+      60
+    ],
+    "hair_hold": [
+      2,
+      67
+    ],
+    "hair_face_clear": [
+      10,
+      15
+    ],
+    "behind_jaw_from": [
+      784,
+      64
+    ]
+  },
+  "eyes": {
+    "half_width": 67,
+    "closed_art": {
+      "ink_below": 150
+    },
+    "iris_travel": [
+      6,
+      4
+    ],
+    "crease_fade": [
+      0.4,
+      0.85
+    ],
+    "lower_from": 0.45,
+    "closed_swap": [
+      0.12,
+      0.15
+    ]
+  },
+  "brows": {
+    "tail_x": {
+      "L": 439,
+      "R": 805
+    },
+    "length": 104
+  },
+  "mouth": {
+    "open_layer": "Mouth_Open",
+    "curve": {
+      "centre": 624,
+      "half": 37
+    },
+    "open_band": [
+      739,
+      864
+    ],
+    "open_centre": 623,
+    "open_half": 82,
+    "open_feather": 20,
+    "closed_line": [
+      769,
+      9
+    ],
+    "variants": {
+      "-2": "Frown",
+      "-1": "Line",
+      "1": "O",
+      "2": "Open"
+    },
+    "open_from": 0.1,
+    "form": {
+      "centre": [
+        623,
+        769
+      ],
+      "half": 33,
+      "lift": 6.4,
+      "drop": 5.1
+    }
+  },
+  "hair": {
+    "locks": {
+      "Hair_Side_L": {
+        "param": "ParamHairSideL",
+        "swing": 44.9,
+        "pitch": 15.3,
+        "root": [
+          352,
+          506
+        ],
+        "tip": "ParamHairSideL2"
+      },
+      "Hair_Side_R": {
+        "param": "ParamHairSideR",
+        "swing": 44.9,
+        "pitch": 15.3,
+        "root": [
+          352,
+          506
+        ],
+        "tip": "ParamHairSideR2"
+      },
+      "Hair_Bang": {
+        "param": "ParamHairBang",
+        "swing": 19.4,
+        "pitch": 10.2,
+        "root": [
+          352,
+          324
+        ]
+      },
+      "Hair_Back": {
+        "param": "ParamHairBack",
+        "swing": 32.9,
+        "pitch": 10.2,
+        "root": [
+          613,
+          728
+        ],
+        "tip": "ParamHairBack2",
+        "seam": false,
+        "physics": {
+          "length": 11.0
+        },
+        "body_from": [
+          858,
+          309
+        ]
+      }
+    },
+    "anchor_layer": "Face_Ear_Contour",
+    "anchor_pin": [
+      45,
+      55
+    ],
+    "seam": [
+      3,
+      30
+    ],
+    "root_power": 1.35,
+    "bend": {
+      "centre_x": 618,
+      "width": 368,
+      "amount": 0.18
+    },
+    "lift": [
+      -4.5,
+      2.5
+    ],
+    "tips": {
+      "from_y": 630,
+      "span": 711,
+      "amount": 38.9,
+      "lift": 4
+    },
+    "lattice": {
+      "step": 32,
+      "x": [
+        0,
+        1255
+      ],
+      "y": [
+        38,
+        1345
+      ],
+      "extra_points": [
+        [
+          492,
+          697
+        ],
+        [
+          756,
+          690
+        ],
+        [
+          490,
+          586
+        ],
+        [
+          756,
+          580
+        ],
+        [
+          618,
+          730
+        ],
+        [
+          623,
+          769
+        ],
+        [
+          622,
+          907
+        ]
+      ]
+    }
+  },
+  "body": {
+    "centre_x": 622,
+    "neck_y": 895,
+    "shoulder_y": 940,
+    "waist_y": 1080,
+    "radius": 302,
+    "turn": 35.9,
+    "shift": 9.0,
+    "side": 0.35,
+    "lean_y": 15.3,
+    "lean_scale": 0.035,
+    "pivot": [
+      623,
+      1120
+    ],
+    "tilt_deg": 0.6,
+    "breath": {
+      "head": 6.4,
+      "shoulder": 15.3,
+      "widen": 0.02,
+      "scale": 0.002
+    },
+    "grid": {
+      "xs": [
+        -300.0,
+        -251.4,
+        -202.8,
+        -154.2,
+        -105.6,
+        -57.0,
+        -8.4,
+        40.2,
+        88.8,
+        137.4,
+        186.0,
+        234.6,
+        283.2,
+        331.8,
+        380.4,
+        429.0,
+        477.6,
+        526.2,
+        574.8,
+        623.4,
+        672.0,
+        720.6,
+        769.2,
+        817.8,
+        866.4,
+        915.0,
+        963.6,
+        1012.2,
+        1060.8,
+        1109.4,
+        1158.0,
+        1206.6,
+        1255.2,
+        1303.8,
+        1352.4,
+        1401.0,
+        1449.6,
+        1498.2,
+        1546.8,
+        1595.4,
+        1644.0
+      ],
+      "ys": [
+        -300.0,
+        -251.4,
+        -202.8,
+        -154.2,
+        -105.6,
+        -57.0,
+        -8.4,
+        40.2,
+        88.8,
+        137.4,
+        186.0,
+        234.6,
+        283.2,
+        331.8,
+        380.4,
+        429.0,
+        477.6,
+        526.2,
+        574.8,
+        623.4,
+        672.0,
+        720.6,
+        769.2,
+        817.8,
+        866.4,
+        915.0,
+        963.6,
+        1012.2,
+        1060.8,
+        1109.4,
+        1158.0,
+        1206.6,
+        1255.2,
+        1303.8,
+        1352.4,
+        1401.0,
+        1449.6,
+        1498.2,
+        1546.8,
+        1595.4,
+        1644.0
+      ]
+    }
+  },
+  "poses": {
+    "legacy_param": "ParamArmPose",
+    "layers": [
+      [
+        "Pose_Wave",
+        ""
+      ],
+      [
+        "Pose_Explain",
+        ""
+      ],
+      [
+        "Pose_Point",
+        ""
+      ],
+      [
+        "Pose_Akimbo",
+        ""
+      ],
+      [
+        "Pose_Eat",
+        ""
+      ],
+      [
+        "Pose_Work",
+        ""
+      ]
+    ],
+    "priority": []
+  },
+  "cheek": {
+    "param": "ParamCheek"
+  },
+  "vts": {
+    "name": "LittleWhale",
+    "file_name": "Model"
+  },
+  "reference": {
+    "image": "../A0-base.png",
+    "shift_y": 90
+  }
+}

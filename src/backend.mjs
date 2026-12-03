@@ -7,7 +7,7 @@ import { CodexDesktop } from './codex-ipc.mjs';
 import { CodexServer } from './codex-server.mjs';
 import { Supervisor } from './supervisor.mjs';
 import { Router, loadPrivateConfig } from './router.mjs';
-import { Voice, voiceProfiles, referenceConfigPath } from './voice.mjs';
+import { Voice, voiceProfiles } from './voice.mjs';
 
 export async function createBackend({dataDir, send, onDemand = true}) {
   const state = new State(join(dataDir, 'state.sqlite'));
@@ -18,16 +18,11 @@ export async function createBackend({dataDir, send, onDemand = true}) {
   const router = new Router({supervisor, state, config: onDemand ? {} : loadPrivateConfig(), motionMcp});
   let voice, speech, prepared = false, codexStartup, retryTimer, refreshTimer, closing = false;
   let queuedSpeech = 0;
-  const profiles = {...voiceProfiles};
-  if (!referenceConfigPath(dataDir)) delete profiles.reference;
-  const profile = () => {
-    const current = voice?.profile || state.get('setting', 'voice')?.profile;
-    return Object.hasOwn(profiles,current) ? current : Object.keys(profiles)[0];
-  };
+  const profile = () => voice?.profile || state.get('setting', 'voice')?.profile || 'reference';
   const speechEnabled = () => state.get('setting', 'speech')?.enabled ?? !onDemand;
   function status() {
     const data = {...supervisor.snapshot(), codexStarted: !!codexStartup,
-      voice: {ready: !!voice?.asrReady, profile: profile(), profiles, enabled: speechEnabled()},
+      voice: {ready: !!voice?.asrReady, profile: profile(), profiles: voiceProfiles, enabled: speechEnabled()},
       router: {ready: !!(router.conversation || router.config.key), model: router.config.model},
       chat: state.list('chat').slice(0, 30).reverse(),
     };
@@ -62,7 +57,7 @@ export async function createBackend({dataDir, send, onDemand = true}) {
   });
   function initVoice(options = {}) {
     if (voice) return;
-    voice = new Voice({dataDir, profile: profile(), ...options});
+    voice = new Voice({dataDir, profile: state.get('setting', 'voice')?.profile, ...options});
     voice.on('ready', status);
     voice.on('problem', text => send({event: 'notice', data: {kind: 'error', text}}));
     speech = new SpeechQueue({voice, send});
@@ -124,7 +119,7 @@ export async function createBackend({dataDir, send, onDemand = true}) {
       case 'speak': return speak(args.text, args.profile, args.instruction, args.allowDownload === true);
       case 'stop-speech': speech?.stop(); return {stopped: true};
       case 'voice':
-        if (!Object.hasOwn(profiles,args.profile)) throw Error('未知音色');
+        if (!voiceProfiles[args.profile]) throw Error('未知音色');
         if (voice) voice.profile = args.profile;
         state.put('setting', 'voice', {profile: args.profile});
         status();

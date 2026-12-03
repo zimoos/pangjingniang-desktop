@@ -12,13 +12,5 @@ verification/private/
 *.sqlite-wal
 /verification/
 /private/
-/config/voices/
-/public/character/index.html
-/public/character/core.js
-/public/character/renderer.js
-/public/character/model.js
-/public/character/*.moc3
-/public/character/texture-*.png
-/public/character/*.gz
 *.gguf
 *.safetensors

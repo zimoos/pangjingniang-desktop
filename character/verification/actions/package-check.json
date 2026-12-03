@@ -1,0 +1,92 @@
+{
+  "model_sha256": "c2522bd5db0420fba038665f7cbba7c933a365d7f4eb27abd010595630e18bc5",
+  "native_random_samples": 600,
+  "folded_triangles": 0,
+  "motion_validation": [
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/talk.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/scold.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/eat.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/dizzy.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/sleep.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/runtime",
+      "motion": "motions/work.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/talk.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/scold.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/eat.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/dizzy.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/sleep.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    },
+    {
+      "folder": "outputs/whale-live2d/vts/whale_vts",
+      "motion": "motions/work.motion3.json",
+      "curves": 28,
+      "duration": 6.0,
+      "loop": true
+    }
+  ],
+  "web_and_native_models_identical": true
+}

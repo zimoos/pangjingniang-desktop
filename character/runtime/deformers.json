@@ -1,0 +1,196 @@
+{
+  "groups": {
+    "Face": [
+      "Face_Skin",
+      "Cheek_Flush_L",
+      "Cheek_Flush_R",
+      "Hat"
+    ],
+    "Eye_L": [
+      "Eye_White_L",
+      "Iris_L",
+      "Eye_Open_L",
+      "Eye_Crease_L",
+      "Eye_Closed_L",
+      "Eye_Smile_L",
+      "Eye_Mask_L"
+    ],
+    "Eye_R": [
+      "Eye_White_R",
+      "Iris_R",
+      "Eye_Open_R",
+      "Eye_Crease_R",
+      "Eye_Closed_R",
+      "Eye_Smile_R",
+      "Eye_Mask_R"
+    ],
+    "Mouth": [
+      "Mouth_Closed",
+      "Mouth_Open",
+      "Mouth_O",
+      "Mouth_Line",
+      "Mouth_Frown"
+    ],
+    "Brow_L": [
+      "Brow_Neutral_L",
+      "Brow_Troubled_L",
+      "Brow_Angry_L"
+    ],
+    "Brow_R": [
+      "Brow_Neutral_R",
+      "Brow_Troubled_R",
+      "Brow_Angry_R"
+    ],
+    "Hair": [
+      "Hair_Side_R",
+      "Hair_Bang"
+    ]
+  },
+  "baked_under_body": [
+    "Hair_Back",
+    "Hair_Side_L"
+  ],
+  "quad": true,
+  "tol_px": 0.35,
+  "tol_swung_px": 0.35,
+  "fit_px": {
+    "Face": {
+      "Face_Skin": [
+        0.014,
+        0.0
+      ],
+      "Cheek_Flush_L": [
+        0.002,
+        0.0
+      ],
+      "Cheek_Flush_R": [
+        0.01,
+        0.0
+      ],
+      "Hat": [
+        0.015,
+        0.0
+      ]
+    },
+    "Eye_L": {
+      "Eye_White_L": [
+        0.0,
+        0.0
+      ],
+      "Iris_L": [
+        0.0,
+        0.0
+      ],
+      "Eye_Open_L": [
+        0.0,
+        0.0
+      ],
+      "Eye_Crease_L": [
+        0.0,
+        0.0
+      ],
+      "Eye_Closed_L": [
+        0.0,
+        0.0
+      ],
+      "Eye_Smile_L": [
+        0.0,
+        0.0
+      ],
+      "Eye_Mask_L": [
+        0.0,
+        0.0
+      ]
+    },
+    "Eye_R": {
+      "Eye_White_R": [
+        0.0,
+        0.0
+      ],
+      "Iris_R": [
+        0.0,
+        0.0
+      ],
+      "Eye_Open_R": [
+        0.0,
+        0.0
+      ],
+      "Eye_Crease_R": [
+        0.0,
+        0.0
+      ],
+      "Eye_Closed_R": [
+        0.0,
+        0.0
+      ],
+      "Eye_Smile_R": [
+        0.0,
+        0.0
+      ],
+      "Eye_Mask_R": [
+        0.0,
+        0.0
+      ]
+    },
+    "Mouth": {
+      "Mouth_Closed": [
+        0.0,
+        0.0
+      ],
+      "Mouth_Open": [
+        0.0,
+        0.0
+      ],
+      "Mouth_O": [
+        0.0,
+        0.0
+      ],
+      "Mouth_Line": [
+        0.0,
+        0.0
+      ],
+      "Mouth_Frown": [
+        0.0,
+        0.0
+      ]
+    },
+    "Brow_L": {
+      "Brow_Neutral_L": [
+        0.0,
+        0.0
+      ],
+      "Brow_Troubled_L": [
+        0.0,
+        0.0
+      ],
+      "Brow_Angry_L": [
+        0.0,
+        0.0
+      ]
+    },
+    "Brow_R": {
+      "Brow_Neutral_R": [
+        0.0,
+        0.0
+      ],
+      "Brow_Troubled_R": [
+        0.0,
+        0.0
+      ],
+      "Brow_Angry_R": [
+        0.0,
+        0.0
+      ]
+    },
+    "Hair": {
+      "Hair_Side_R": [
+        0.049,
+        0.242
+      ],
+      "Hair_Bang": [
+        0.132,
+        0.273
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+folded triangles 0 {}
+Live2D Cubism SDK Core Version 6.0.1

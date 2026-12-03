@@ -1,0 +1,108 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Model.moc3",
+    "Textures": [
+      "texture_00.png"
+    ],
+    "DisplayInfo": "Model.cdi3.json",
+    "Physics": "Model.physics3.json",
+    "Expressions": [
+      {
+        "Name": "smile",
+        "File": "smile.exp3.json"
+      },
+      {
+        "Name": "surprise",
+        "File": "surprise.exp3.json"
+      },
+      {
+        "Name": "angry",
+        "File": "angry.exp3.json"
+      },
+      {
+        "Name": "troubled",
+        "File": "troubled.exp3.json"
+      },
+      {
+        "Name": "wave",
+        "File": "wave.exp3.json"
+      },
+      {
+        "Name": "explain",
+        "File": "explain.exp3.json"
+      },
+      {
+        "Name": "point",
+        "File": "point.exp3.json"
+      },
+      {
+        "Name": "blush",
+        "File": "blush.exp3.json"
+      },
+      {
+        "Name": "talk",
+        "File": "talk.exp3.json"
+      },
+      {
+        "Name": "scold",
+        "File": "scold.exp3.json"
+      },
+      {
+        "Name": "eat",
+        "File": "eat.exp3.json"
+      },
+      {
+        "Name": "dizzy",
+        "File": "dizzy.exp3.json"
+      },
+      {
+        "Name": "sleep",
+        "File": "sleep.exp3.json"
+      },
+      {
+        "Name": "work",
+        "File": "work.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Actions": [
+        {
+          "File": "motions/talk.motion3.json"
+        },
+        {
+          "File": "motions/scold.motion3.json"
+        },
+        {
+          "File": "motions/eat.motion3.json"
+        },
+        {
+          "File": "motions/dizzy.motion3.json"
+        },
+        {
+          "File": "motions/sleep.motion3.json"
+        },
+        {
+          "File": "motions/work.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

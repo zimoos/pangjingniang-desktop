@@ -1,0 +1,101 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "mode": "talk",
+      "pose": 2,
+      "effects": 1,
+      "finite": true
+    },
+    {
+      "mode": "scold",
+      "pose": 4,
+      "effects": 1,
+      "finite": true
+    },
+    {
+      "mode": "eat",
+      "pose": 5,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "dizzy",
+      "pose": 0,
+      "effects": 6,
+      "finite": true
+    },
+    {
+      "mode": "sleep",
+      "pose": 0,
+      "effects": 3,
+      "finite": true
+    },
+    {
+      "mode": "work",
+      "pose": 6,
+      "effects": 1,
+      "finite": true
+    },
+    {
+      "mode": "idle",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "happy",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "shy",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "surprise",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "angry",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "sad",
+      "pose": 0,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "wave",
+      "pose": 1,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "explain",
+      "pose": 2,
+      "effects": 0,
+      "finite": true
+    },
+    {
+      "mode": "point",
+      "pose": 3,
+      "effects": 0,
+      "finite": true
+    }
+  ],
+  "cleanup": {
+    "pose": 0,
+    "effects": 0,
+    "cheek": 1.6081693972289787e-9,
+    "tap": 1.263135815311947e-239
+  }
+}

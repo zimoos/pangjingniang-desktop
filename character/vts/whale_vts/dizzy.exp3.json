@@ -1,0 +1,22 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0,
+  "FadeOutTime": 0,
+  "Parameters": [
+    {
+      "Id": "ParamArmPose",
+      "Value": 0,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "Value": 16,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamMouthVariant",
+      "Value": 1,
+      "Blend": "Overwrite"
+    }
+  ]
+}

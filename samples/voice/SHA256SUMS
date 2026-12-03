@@ -6,3 +6,4 @@ d79a4af15ea9f9acadd7aaa208e0b17bf172cdd5133edb182220045fb479c64d  samples/voice/
 a0ef7a5d8ba2822653d855e9402956f8458bd5cb9b387bade92048de38e04c59  samples/voice/wake-clear.wav
 650e4347c32b123fb3a195d6db08d3af36e802ed70a94012f9dcc8c5ee14c25d  samples/voice/wake-test-48k.wav
 93c3b0d78497dba2a199b210da097e417f4fa5af9ffa37e230be9585199acd92  samples/voice/wake-test.wav
+de48369e061b48323305236193cf54779f73d9ccfe63baf3860d69ac09405107  config/voices/reference.wav
